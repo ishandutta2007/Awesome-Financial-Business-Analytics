@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Analytics (Sage Intacct Interactive Custom Report Writer & Planning)](https://sage.com)**  
-
-  Cloud financial intelligence and visual analytics suite built into Sage Intacct delivering real-time multi-dimensional GL reporting, board books, and cash-flow dashboards.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom KPI scorecards.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A and financial analytics software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI dashboards.
-
-
-
-- **[Reach Reporting](https://reachreporting.com)**  
-
-  Visual financial reporting and automated live-data dashboard software enabling accountants and CFOs to build custom multi-entity financial statements and client board packs.
-
-
-
-- **[Syft Analytics (by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial analytics, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports.
-
-
-
-- **[Microsoft Power BI](https://microsoft.com)**  
-
-  Industry-benchmark enterprise Business Intelligence platform offering DAX financial modeling, Power Query ETL, paginated financial statements, and deep Excel/Microsoft 365 integration.
-
-
-
-- **[Tableau (by Salesforce)](https://tableau.com)**  
-
-  Leading visual analytics and enterprise BI platform renowned for interactive executive dashboards, ad-hoc visual exploration, Tableau Pulse AI metrics, and Salesforce/ERP connectivity.
-
-
-
-- **[Google Looker & Looker Studio](https://google.com)**  
-
-  Enterprise BI and semantic modeling platform powered by LookML enabling data teams to govern consistent financial metrics, embedded customer analytics, and self-service exploration.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A and financial analytics solution automating ERP/CRM data consolidation, variance analysis, and interactive web dashboards while preserving native Excel models.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Looker & Looker Studio](https://google.com)** | Enterprise BI and semantic modeling platform powered by LookML enabling data teams to govern consistent financial metrics, embedded customer analytics, and self-service exploration. | **$9/user/project/mo** (Looker Studio Pro); **$5,000/mo** (Looker Standard, includes 10 Standard + 2 Developer users) | **Looker Studio:** $0 forever (unlimited reports, Google connectors, 1 email schedule/report, no simultaneous editing); **Looker:** Demo/POC only (no self-serve free tier) | **~$350B+ annual revenue** (Alphabet) |
+| **[Microsoft Power BI](https://microsoft.com)** | Industry-benchmark enterprise Business Intelligence platform offering DAX financial modeling, Power Query ETL, paginated financial statements, and deep Excel/Microsoft 365 integration. | **$14/user/mo** (Power BI Pro, billed annually) | **$0 forever** (Power BI Desktop: 100+ data sources, local authoring, **1 GB** dataset limit, no cloud sharing or scheduled cloud refreshes) | **~$245B+ annual revenue** (Microsoft) |
+| **[Tableau (by Salesforce)](https://tableau.com)** | Leading visual analytics and enterprise BI platform renowned for interactive executive dashboards, ad-hoc visual exploration, Tableau Pulse AI metrics, and Salesforce/ERP connectivity. | **$15/user/mo** Viewer, **$42/user/mo** Explorer, **$75/user/mo** Creator (billed annually; min. 1 Creator required) | **15-day free trial** (Tableau Cloud & Desktop; full creation, sharing, and data connection access) | **~$37.9B annual revenue** (Salesforce) |
+| **[Sage Analytics (Sage Intacct Interactive Custom Report Writer & Planning)](https://sage.com)** | Cloud financial intelligence and visual analytics suite built into Sage Intacct delivering real-time multi-dimensional GL reporting, board books, and cash-flow dashboards. | **~$10,920–$12,000/year** (entry-level 1-user Core Financial Management; +$12,000+ implementation) | **No free tier or self-serve trial** (live guided demo only via Sage/certified partners) | **~$2.9B annual revenue** (Sage Group) |
+| **[Syft Analytics (by Xero)](https://syftanalytics.com)** | Interactive financial analytics, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports. | **$23/mo** (Standard/Essential tier, single-currency) | **14-day free trial** (full reporting, forecasting, and consolidation dashboard access) | **~$1.1B+ annual revenue** (Xero; Syft acquired for $70M) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A and financial analytics solution automating ERP/CRM data consolidation, variance analysis, and interactive web dashboards while preserving native Excel models. | **~$24,000/year** (entry-level; mid-market typically $35,000–$80,000/year, 2+ users, 1+ integration) | **No free tier or free trial** (sales-led demo only) | **~$100M+ valuation** ($50M+ raised) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets. | **$59/mo** (Pro Starter, 1 company, unlimited users); **$67/mo** (Portfolio, up to 100 companies) | **14-day free trial** (full feature access with imported company data) | **~$20M+ est. annual revenue** |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A and financial analytics software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI dashboards. | **$10,000/year** (SMB Starter, 1-year forecast); **$50/mo** (Accounting/CFO Partner Essentials) | **No free tier or free trial** (personalized demo only) | **~$15M+ est. annual revenue** ($30M+ raised) |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom KPI scorecards. | **$75/mo** (Business Plan, 1 organisation); **$295–$349/mo** (Advisor Starter, up to 10 orgs) | **14-day free trial** (no credit card required) | **~$10M+ est. annual revenue** |
+| **[Reach Reporting](https://reachreporting.com)** | Visual financial reporting and automated live-data dashboard software enabling accountants and CFOs to build custom multi-entity financial statements and client board packs. | **$149/mo** (1 data connection, unlimited users) | **30-day free trial** (no credit card, multi-company); auto-downgrades to **$0/mo Free Version** (view-only, 24h sync, up to 5 members) | **~$5M+ est. annual revenue** |
 
 
 
