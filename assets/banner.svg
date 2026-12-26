@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111b36"/>
+      <stop offset="100%" stop-color="#0b132b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Animated Ambient Glows (Background) -->
+  <circle cx="220" cy="160" r="180" fill="url(#glow1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;130;160" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="200" fill="url(#glow2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;190;160" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Financial Chart Line (Background) -->
+  <path d="M 40 250 Q 180 210, 320 230 T 600 170 T 880 120 T 1160 65"
+        fill="none" stroke="url(#accentGrad)" stroke-width="3" stroke-opacity="0.35"
+        stroke-dasharray="1400" stroke-dashoffset="1400">
+    <animate attributeName="stroke-dashoffset" values="1400;0;0" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Subtle Animated Data Nodes -->
+  <circle cx="320" cy="230" r="4" fill="#38bdf8" opacity="0.6">
+    <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="170" r="4" fill="#818cf8" opacity="0.6">
+    <animate attributeName="r" values="3;6;3" dur="3s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="880" cy="120" r="4" fill="#34d399" opacity="0.6">
+    <animate attributeName="r" values="3;6;3" dur="3s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g>
+    <rect x="60" y="68" width="1080" height="184" rx="12" fill="#0a0f1e" fill-opacity="0.55" stroke="#334155" stroke-width="1"/>
+    <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Financial &amp; Business Analytics
+    </text>
+    <text x="600" y="182" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated Ecosystem of SaaS Platforms, Open-Source BI, Semantic Layers &amp; OLAP Engines
+    </text>
+    <line x1="420" y1="208" x2="780" y2="208" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
