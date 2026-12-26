@@ -62,7 +62,7 @@ The global **Financial & Business Analytics / Business Intelligence** software m
 
 ## 🚀 Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine automating weekly CFO KPI digests, anomaly alerts, board-pack PDF generation, and cross-system financial data syncs.
